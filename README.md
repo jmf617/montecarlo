@@ -5,10 +5,11 @@ A single-file, browser-based Monte Carlo simulator for early retirement planning
 Live demo: https://jmf617.github.io/montecarlo/
 
 What it does
-Runs 10,000-iteration Monte Carlo simulations using log-normal equity/bond returns and stochastic inflation.
+Runs 10,000-iteration Monte Carlo simulations using normal equity/bond returns and stochastic inflation.
 Applies Guyton-Klinger preservation/prosperity guardrails to adjust spending dynamically based on withdrawal rate.
 Models a cash bridge (pre-72(t) years funded outside the portfolio), a cash shield (reserve drawn before equities in down years), Social Security start age/COLA, mortgage payoff, Roth conversion tax drag, medical cost shocks, optional parental cost absorption, and optional one-time windfalls or large expenditures.
 Compares six built-in scenarios (Base, Conservative, Peso Shock, Tax Stress, Parent Absorption, Combined Stress) side by side.
+V17 engine fixes: Social Security is indexed by CPI up to the claiming year and then grows only by COLA; supplemental income uses an exact half-open window and is not pre-inflated in year 0; Peso Shock, Parent Absorption, and Combined Stress tabs always apply their shocks once.
 Lets you save, load, and export named parameter sets locally in your browser (no server, no account).
 Renders a portfolio fan chart (P10/median/P90), a failure-by-age histogram, and key findings — all client-side via <canvas>.
 Usage
